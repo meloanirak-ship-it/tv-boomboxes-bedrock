@@ -12,3 +12,4 @@ find_library(log-lib log)
 target_link_libraries(TVBoomboxes
     ${log-lib}
 )
+main.cpp, MyMod.cpp, manifest.json.in 
